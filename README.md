@@ -50,6 +50,8 @@ If the app is force-quit (`kill -9`), the remote's keys stay muted until it is r
 
 ## Licence
 
-Free for non-commercial use. You may study this code and adapt it, for example to other platforms, as long as
-you do not charge for it or for anything derived from it. The full licence text will follow.
+Free for personal and studio use. You may study this code and adapt it, for example to other platforms, as long
+as nobody charges for it or for anything derived from it. Derived software is always free and never sold, must
+credit and link to NoiseFloor as the original, and must say clearly that it has nothing to do with NoiseFloor.
+See [LICENSE](LICENSE) for the full terms.
 This is source-available software, not open source.

@@ -1,0 +1,64 @@
+NoiseFloor Source-Available Licence 1.0
+
+Copyright (c) 2026 Amp Room SL (NoiseFloor). All rights reserved except as granted below.
+
+In short: the software is free. Use it at home or in your studio, study the code, adapt it.
+Nobody may charge for it, or for anything derived from it: derived software is always free and never sold.
+It must credit and link to NoiseFloor as the original, and say clearly that it is not a NoiseFloor product.
+This summary is not part of the terms.
+
+1. Definitions
+"Software" means the source code and other files in this repository, and the applications built from them.
+"Adaptation" means any modified version, port or other work derived from the Software.
+"Charge" means to ask for or receive money or anything else of value in exchange for access to, a copy of,
+or the use of the Software or an Adaptation. It includes sales, rentals, subscriptions, licence fees, paid
+downloads, paid unlocks, requested donations and advertising placed inside the Software or the Adaptation.
+
+2. What you may do, free of charge
+(a) Use the Software for any purpose, personal or professional. Using it as a tool in your own paid work,
+    for example during a recording session you are paid for, is allowed.
+(b) Read, study, build and modify the source code.
+(c) Make Adaptations, for example for other platforms.
+(d) Share the source code, and share your Adaptations as source code or as applications, subject to
+    sections 3 and 4.
+
+3. What you may not do
+(a) Charge for the Software or for an Adaptation. Every Adaptation, and anything derived from it, must
+    always be free of charge and may never be sold.
+(b) Include the Software or an Adaptation in a product, bundle, device or service that you charge for.
+(c) Redistribute the installers or applications published by NoiseFloor. Link to the download page at
+    https://noiseflooraudio.com instead.
+(d) Distribute a build of the unmodified Software. Applications you share must be Adaptations.
+(e) Grant anyone rights that go beyond this licence.
+
+4. Conditions for sharing
+(a) Include this licence and the copyright notice above.
+(b) Share Adaptations under this same licence.
+(c) State clearly that you changed the Software.
+(d) Credit NoiseFloor as the author of the original and link to it:
+    "Based on the original software by NoiseFloor: https://noiseflooraudio.com"
+(e) State clearly that the Adaptation is not a NoiseFloor product:
+    "This software is derived from NoiseFloor's, but it has nothing to do with NoiseFloor. NoiseFloor did
+    not make it, does not endorse it and does not support it."
+(f) Show the notices in (d) and (e) wherever the Adaptation is offered or downloaded, in its documentation
+    and in its About window or equivalent.
+
+5. Names and marks
+This licence gives no right to the NoiseFloor name, logos or application icons. An Adaptation must use its
+own name and icon and must not suggest that NoiseFloor made or endorses it. The notices in section 4 are
+the only use of the NoiseFloor name allowed. Other trademarks mentioned in the Software belong to their
+owners.
+
+6. Termination
+Your rights end if you break this licence. They are restored if you stop and put things right within 30 days
+of learning of the breach.
+
+7. No warranty and no liability
+The Software is provided free of charge and "as is", without warranty of any kind. To the extent the law
+allows, Amp Room SL is not liable for any damage arising from the Software or its use. Nothing here limits
+rights that cannot be limited by law, including consumer rights.
+
+8. General
+This licence applies to the Software even where the general terms of the NoiseFloor website say otherwise.
+It is governed by Spanish law. For permission to do anything it does not allow, contact NoiseFloor through
+https://noiseflooraudio.com.
